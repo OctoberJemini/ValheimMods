@@ -1,8 +1,8 @@
 {
   "name": "Epic_Loot_Skulds_Thread_Graphic",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/OctoberJemini/ValheimMods/tree/main/mods/Epic_Loot_Skulds_Thread_Graphic",
-  "description": "Give Skuld's Thread a Viking makeover. Swap Epic Loot's dark spool for a cream-colored 3D rope coil with a tied knot and matching inventory and tracker icons.",
+  "description": "Every Viking could use a little more spiritual blessing. Give Skuld's Thread the look of a hand-tied blessing cord, in the world, in your inventory, and on your tracker.",
   "dependencies": [
     "RandyKnapp-EpicLoot-0.16.0",
     "ValheimModding-Jotunn-2.30.3",

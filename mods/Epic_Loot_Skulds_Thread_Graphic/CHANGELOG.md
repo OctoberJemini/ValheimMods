@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Update the listing with the blessing-cord description.
+- Includes the same playtested plugin binary and dependencies.
+
 ## 0.1.1
 
 - Refresh the store description and explain what players will see in game.

@@ -1,10 +1,13 @@
 # Epic Loot Skuld's Thread Graphic
 
-**Give Skuld's Thread a Viking makeover.**
+**Every Viking could use a little more spiritual blessing.**
 
-Epic Loot's dark spool becomes a cream-colored coil of rope with a tied knot and dangling ends. The new 3D model comes with matching artwork for your inventory and tracker. See the before-and-after below for the swap at a glance.
+Before you sail into the mist, take a little something with you. This Epic Loot add-on gives Skuld’s Thread the look of a hand-tied blessing cord, the kind someone might press into your palm at the shore.
 
-Keep tracking as usual. This cosmetic add-on preserves the item's stats, recipes, and tracker behavior.
+*May you find what you seek. May you find your way home.*
+
+The blessing cord gets its own look in the world, in your inventory, and on your tracker. Skuld’s Thread still guides you just as it always has.
+
 
 ![Before and after comparison](https://raw.githubusercontent.com/OctoberJemini/ValheimMods/main/mods/Epic_Loot_Skulds_Thread_Graphic/artwork/before-after.png)
 
