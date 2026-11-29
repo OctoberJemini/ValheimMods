@@ -1,6 +1,10 @@
 # Epic Loot Skuld's Thread Graphic
 
-Gives Epic Loot's Skuld's Thread a cream-colored, knotted rope model and matching inventory and tracker icons. This cosmetic add-on preserves the existing item, stats, recipes, and tracker behavior.
+**Give Skuld's Thread a Viking makeover.**
+
+Epic Loot's dark spool becomes a cream-colored coil of rope with a tied knot and dangling ends. The new 3D model comes with matching artwork for your inventory and tracker. See the before-and-after below for the swap at a glance.
+
+Keep tracking as usual. This cosmetic add-on preserves the item's stats, recipes, and tracker behavior.
 
 ![Before and after comparison](https://raw.githubusercontent.com/OctoberJemini/ValheimMods/main/mods/Epic_Loot_Skulds_Thread_Graphic/artwork/before-after.png)
 
